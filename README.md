@@ -132,6 +132,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [ratshade](https://github.com/ay27/ratshade) - A headless 3D renderer for checking mesh files such as OBJ, glTF, and Blender scenes, with a proved shader compiler; image quality and format support are tested, not proved.
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Rayon-style parallel collections with proved contracts for maps, reductions, searches, and stable sorting.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with joins, grouping, CSV, Arrow, and Parquet; core operations such as filters and joins have proved contracts, while lazy queries are only tested.
+- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, clustering, and pipelines, proved free of out-of-bounds access and integer overflow; model quality is tested, not proved.
 
 ### Proofs in AnTT
 
