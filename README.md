@@ -97,6 +97,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
 - [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
 - [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - A CLI and version-pinned contracts for existing Rust crates that report which properties are proved with Rattle, model-checked, or unchecked.
+- [rattle-lens](https://github.com/Aschere1/rattle-lens) - A browser and command-line checker that explains contracts in plain English and flags ones weakened between versions, using text rules rather than AnTT.
 
 ### Getting Started
 
