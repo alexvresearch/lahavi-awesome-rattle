@@ -129,6 +129,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [LemmaDB](https://github.com/reachjalil/lemmadb) - A small PostgreSQL-compatible database in research preview, whose engine code is proved against its contracts; the SQL, file, and network layers are tested, not proved.
 - [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - The single-player game of Doom, proved free of panics and undefined behaviour, with twelve proved rules of the game and tests against Chocolate Doom.
 - [ratshade](https://github.com/ay27/ratshade) - A headless 3D renderer for checking mesh files such as OBJ, glTF, and Blender scenes, with a proved shader compiler; image quality and format support are tested, not proved.
+- [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Rayon-style parallel collections with proved contracts for maps, reductions, searches, and stable sorting.
 
 ### Proofs in AnTT
 
