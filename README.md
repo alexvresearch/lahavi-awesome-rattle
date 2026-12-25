@@ -136,6 +136,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with joins, grouping, CSV, Arrow, and Parquet; core operations such as filters and joins have proved contracts, while lazy queries are only tested.
 - [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, clustering, and pipelines, proved free of out-of-bounds access and integer overflow; model quality is tested, not proved.
 - [RattleSQL](https://github.com/RattleSQL/RattleSQL) - A SQLite file reader in Rattle with a proved integer decoder; queries are tested against SQLite, and proofs for writes and crash recovery are planned.
+- [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with gradients, layers, and optimizers, proved as exact floating-point operations; that the slopes are true derivatives is tested, not proved.
 
 ### Proofs in AnTT
 
